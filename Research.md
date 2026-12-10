@@ -12,7 +12,9 @@ Data are not only ubiquitous in society, but are increasingly complex both in si
 
 * [*Introduction to R for Social Scientists: A Tidy Programming Approach*](https://www.routledge.com/Introduction-to-R-for-Social-Scientists-A-Tidy-Programming-Approach/Kennedy-Waggoner/p/book/9780367460723){:target="_blank"} (with Ryan Kennedy). 2021. *Chapman & Hall/CRC Press*
 
-In our book, we introduce the Tidy approach to programming in R for social science research to help quantitative researchers develop a modern technical toolbox. We include hundreds of lines of code to demonstrate a suite of techniques for developing and debugging an efficient social science research workflow. To deepen our dedication to teaching Tidy best practices for conducting social science research in R, we include numerous examples using real world data including the American National Election Study and the World Indicators Data. Companion site, extra resources, and replication code are [here](https://i2rss.weebly.com/){:target="_blank"}.
+In our book, we introduce the Tidy approach to programming in R for social science research to help quantitative researchers develop a modern technical toolbox. We include hundreds of lines of code to demonstrate a suite of techniques for developing and debugging an efficient social science research workflow. To deepen our dedication to teaching Tidy best practices for conducting social science research in R, we include numerous examples using real world data including the American National Election Study and the World Indicators Data.
+
+  * *$\rightarrow$ Second edition under contract*
 
 
 * [*Unsupervised Machine Learning for Clustering in Political and Social Research*](https://www.cambridge.org/core/elements/unsupervised-machine-learning-for-clustering-in-political-and-social-research/BF62D1E8F6DB3237D5CE524FBFCBA33A){:target="_blank"}. 2020. *Cambridge University Press*
@@ -21,6 +23,8 @@ In the age of data-driven problem-solving, applying sophisticated computational 
 
 
 ### Papers
+
+* [Impact of COVID-19 lockdown on coverage of maternal health and nutrition care in India, 2012-2023: A Single Interrupted Time-series analysis](https://www.nature.com/articles/s41598-026-67577-9){:target="_blank"} (with Pascal Geldsetzer, Rajesh Kumar Rai, Anamitra Barik, Nilanjana Gupta, Sabri Bromage, Sandhya S Kumar, Jan-Walter De Neve, Gopal Krishna Dhali, Abhijit Chowdhury, and Utz Johann Pape). 2026. *Scientific Reports*
 
 * [Democratizing Algorithm Development: Rethinking the Design of Complex Hybrid Decision-Making Systems](./resfiles/waggoner_cn_2025.pdf). 2025. *Proceedings of the International Conference on Complex Networks and their Applications XIV*
 
