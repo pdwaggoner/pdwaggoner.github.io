@@ -10,7 +10,7 @@ ___________
 Data are not only ubiquitous in society, but are increasingly complex both in size and dimensionality. Dimension reduction offers researchers and scholars the ability to make such complex, high dimensional data spaces simpler and more manageable. My book offers readers a suite of modern unsupervised dimension reduction techniques along with hundreds of lines of R code, to efficiently represent the original high dimensional data space in a simplified, lower dimensional subspace. Launching from the earliest dimension reduction technique principal components analysis and using real social science data, I introduce and walk readers through application of the following techniques: locally linear embedding, t-distributed stochastic neighbor embedding (t-SNE), uniform manifold approximation and projection, self-organizing maps, and deep autoencoders. The result is a well-stocked toolbox of unsupervised, nonparametric methods for tackling the complexities of high dimensional data so common in modern society. Replication code is [here](https://github.com/pdwaggoner/dimension-reduction-CUP){:target="_blank"}. 
 
 
-* [*Introduction to R for Social Scientists: A Tidy Programming Approach*](https://www.routledge.com/Introduction-to-R-for-Social-Scientists-A-Tidy-Programming-Approach/Kennedy-Waggoner/p/book/9780367460723){:target="_blank"} (with Ryan Kennedy). 2021. *Chapman & Hall/CRC Press* **Second edition under contract**
+* [*Introduction to R for Social Scientists: A Tidy Programming Approach*](https://www.routledge.com/Introduction-to-R-for-Social-Scientists-A-Tidy-Programming-Approach/Kennedy-Waggoner/p/book/9780367460723){:target="_blank"} (with Ryan Kennedy). 2021. *Chapman & Hall/CRC Press*. **Second edition under contract**
 
 In our book, we introduce the Tidy approach to programming in R for social science research to help quantitative researchers develop a modern technical toolbox. We include hundreds of lines of code to demonstrate a suite of techniques for developing and debugging an efficient social science research workflow. To deepen our dedication to teaching Tidy best practices for conducting social science research in R, we include numerous examples using real world data including the American National Election Study and the World Indicators Data. 
 
@@ -95,7 +95,17 @@ In the age of data-driven problem-solving, applying sophisticated computational 
 
 * [Subjective experience in AI systems: What do AI researchers and the public believe?](https://arxiv.org/pdf/2506.11945){:target="_blank"} (with Jeff Sebo, David Chalmers, Lucius Caviola, Noemi Dreksler, Carter Allen, Joshua Lewis, Kate Mays)
 
-* And some others here and there
+* easystats: A Unified Framework for Statistical Analysis in R (with Daniel Lüdecke, Mattan S. Ben-Shachar, Indrajeet Patil, Brenton M. Wiernik, Etienne Bacher, Rémi Thériault, and Dominique Makowski). Under review. 
+			
+* Estimating Missing Mass in Ranked Systems (with Matthew Hindman). In preparation.
+			
+* On the Identifiability of User Adaptation in Co-Adaptive Neural Interfaces. In preparation.
+			
+* Diversified Additive Ensembles. In preparation.
+			
+* Graph Constrained State Space Models for Forecasting Social Phenomena. In preparation.
+			
+* Accuracy and Fairness in Public Policy Algorithms: An Experiment on Policy Preferences (with Ryan Kennedy, Adam Ozer, and Miriam Shiran). In preparation.
 
 ### Other Writing (Op-Eds, Blogs, Non-Peer-Reviewed, etc.)
 ##### >> Note: regular contributor to the [ASA CCD blog](https://ccdportfolio.netlify.app/blog/){:target="_blank"} and [R-Bloggers](https://www.r-bloggers.com/){:target="_blank"}. Selected posts listed here.
