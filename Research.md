@@ -14,7 +14,7 @@ Data are not only ubiquitous in society, but are increasingly complex both in si
 
 In our book, we introduce the Tidy approach to programming in R for social science research to help quantitative researchers develop a modern technical toolbox. We include hundreds of lines of code to demonstrate a suite of techniques for developing and debugging an efficient social science research workflow. To deepen our dedication to teaching Tidy best practices for conducting social science research in R, we include numerous examples using real world data including the American National Election Study and the World Indicators Data.
 
-    * *Second edition under contract*
+   * *Second edition under contract*
 
 
 * [*Unsupervised Machine Learning for Clustering in Political and Social Research*](https://www.cambridge.org/core/elements/unsupervised-machine-learning-for-clustering-in-political-and-social-research/BF62D1E8F6DB3237D5CE524FBFCBA33A){:target="_blank"}. 2020. *Cambridge University Press*
