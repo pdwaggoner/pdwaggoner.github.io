@@ -3,7 +3,7 @@ ___________
 
 ## Welcome!
 
-My name is Philip Waggoner, and I am a Data Architect at the [Data Intensive Social Science Center](https://dissc.yale.edu/){:target="_blank"} at Yale University. 
+My name is Philip Waggoner, and I am a Data Architect at the [Data Intensive Social Science Center](https://dissc.yale.edu/){:target="_blank"} at Yale University, and jointly appointed in the Division of Computational Methods and Research Data Services at Yale Library. 
 
 I have served in a variety of roles such as Director of Data Science at YouGov, Senior Research Scientist in Applied Mathematics and Statistics at the Colorado School of Mines, Data Scientist at the Center for the Governance of AI at Oxford, and a few others. 
 
