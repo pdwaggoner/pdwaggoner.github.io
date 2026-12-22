@@ -5,6 +5,8 @@ ___________
 
 My name is Philip Waggoner, and I am a Data Architect at the [Data Intensive Social Science Center](https://dissc.yale.edu/){:target="_blank"} at Yale University, and jointly appointed in the Division of Computational Methods and Research Data Services at Yale Library. 
 
+I am also Founder and CTO of [Lemma](https://www.lemmadata.com/){:target="_blank"}, where we make tools for work and life.
+
 I have served in a variety of roles such as Director of Data Science at YouGov, Senior Research Scientist in Applied Mathematics and Statistics at the Colorado School of Mines, Data Scientist at the Center for the Governance of AI at Oxford, and a few others. 
 
 I did my postdoc at Stanford University at the School of Medicine, advised by [Pascal Geldsetzer](https://profiles.stanford.edu/pascal-geldsetzer){:target="_blank"} in the Division of Primary Care and Population Health.
